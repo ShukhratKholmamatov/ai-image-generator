@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Image Generator</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+
+<div class="container">
+  <h1>AI Image Generator</h1>
+
+  <div class="controls">
+    <input id="prompt" placeholder="Describe the image..." />
+    <select id="count">
+      <option value="1">1</option>
+      <option value="2">2</option>
+      <option value="4" selected>4</option>
+      <option value="6">6</option>
+    </select>
+    <button id="generateBtn">Generate</button>
+  </div>
+
+  <div id="gallery" class="gallery"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
